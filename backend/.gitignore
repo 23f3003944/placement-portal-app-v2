@@ -1,0 +1,10 @@
+.env/
+
+node_modules/
+
+*.db
+__pycache__/
+
+instance/
+
+static/resume_uploads
